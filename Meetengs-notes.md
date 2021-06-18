@@ -1,9 +1,9 @@
 14.06 
-1. Login form on a main page
-2. Educational materials
-3. Environment for administrator
-4. Environment for student
-5. Environment for teacher
+1. Create Login form on a main page
+2. Add Educational materials on the site 
+3. Create Environment for administrator
+4. Create Environment for student
+5. Create Environment for teacher
 
 17.06
 1. Add login form via Google
