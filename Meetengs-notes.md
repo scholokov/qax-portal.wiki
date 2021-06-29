@@ -4,7 +4,7 @@
 1. Decrease interline space among book names
 1. Sorting of Programmes in alphabetic order
 1. Mention links towards projects within the Project Acticles
-1. Mention PM names within the Project Acticles
+1. Mention names of acting Project Managers within the Project Acticles
 1. Move "The latest changes/articles" block from  the "ALL" Page to the "Calendar" page
 1. Make "Calendar" as Home Page
 1. Delete "ALL" Page
