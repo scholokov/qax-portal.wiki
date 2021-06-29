@@ -1,3 +1,18 @@
+# 2021-06-29
+## Actions (Top - most important)
+1. Prepare the first task задачу for QA 30/06/2021
+1. Decrease interline space among book names
+1. Sorting of Programmes in alphabetic order
+1. Mention links towards projects within the Project Acticles
+1. Mention PM names within the Project Acticles
+1. Move "The latest changes/articles" block from  the "ALL" Page to the "Calendar" page
+1. Make "Calendar" as Home Page
+1. Delete "ALL" Page
+
+## Ideas
+1. Rating of books (e.g. With stars XX - must read; X - good to read)
+1. List of the most popular interview questions (for QA only ?)
+
 # 2021-06-22
 ## Actions (Top - most important)
 1. Transfer the already existing information from the Projects (articles, videos, etc.) to the Portal @Denis
