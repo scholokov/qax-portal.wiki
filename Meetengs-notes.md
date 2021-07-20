@@ -2,6 +2,7 @@
 ## Actions (Top - most important)
 1. Header: Duplicate the list of items from QA to PM/BA
 1. Prepare the list of bugs to be resolved
+1. Set up the Task Tracking Environment 
 
 ## Ideas
 1. Make Scroll down button more bold
