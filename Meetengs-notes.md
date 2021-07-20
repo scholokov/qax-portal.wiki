@@ -1,3 +1,12 @@
+# 2021-07-20
+## Actions (Top - most important)
+1. Header: Duplicate the list of items from QA to PM/BA
+1. Prepare the list of bugs to be resolved
+
+## Ideas
+1. Make Scroll down button more bold
+1. Header: Improve the design of (size; font, etc.)
+
 # 2021-06-29
 ## Actions (Top - most important)
 1. Prepare the first task задачу for QA 30/06/2021
