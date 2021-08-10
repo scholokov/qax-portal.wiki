@@ -1,3 +1,9 @@
+# 2021-08-03
+## Actions (Top - most important)
+1. Change the name of the issue - Fuctional testing
+1. Creating a test plan
+1. Add priarty to the issues
+
 # 2021-07-20
 ## Actions (Top - most important)
 1. Header: Duplicate the drop-down list of items from QA to PM/BA
