@@ -1,5 +1,5 @@
 **1. Issue workflow general:**
-New > Feedback > In Progress  > Resolved > Closed
+New >  In Progress  > Resolved 
 
 **2. Issue workflow for QA:**
-New > Feedback > In Progress  > Ready for testing > Resolved > Closed
+New > In Progress  > Ready for testing > Resolved 
