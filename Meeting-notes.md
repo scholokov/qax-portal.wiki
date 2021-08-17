@@ -1,6 +1,6 @@
 # 2021-08-17
 ## Actions (Top - most important)
-1. Create task for design testing (figma https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Untitled?node-id=0%3A1) - priority high - after testing to create task for implementation
+1.Create task for design testing (figma https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Untitled?node-id=0%3A1) - priority high - after testing to create task for implementation
 1.Provide the logo of the portal - for the designer
 1.Descussion of creating a welcom page (descriptive part) (transition from camp to portal) - ask Nazar to attand the meeting
 1.Create a task to discuss what we want from this page, how it will look
