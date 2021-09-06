@@ -1,3 +1,10 @@
+# 2021-08-31
+## Actions (Top - most important)
+1. Create Sprint 3 and add all the tasks except "Resolved"
+1. Update status about the logo of the Portal 
+1. Redesign the page of project ( https://portal.qax-camp.com.ua/qax-6-0-portal/ ) as Camp (https://portal.qax-camp.com.ua/qax-3-0-camp/) - dev
+1. Discussion of creating a task of navigation through the materials - (where is material, how to find) 
+
 # 2021-08-17
 ## Actions (Top - most important)
 1. Create task for design testing (figma https://www.figma.com/file/UyTNSS6KCOdphdTev1HrLF/Untitled?node-id=0%3A1) - priority high - after testing to create task for implementation
