@@ -1,3 +1,9 @@
+# 2021-09-07
+## Actions (Top - most important)
+1. Implement a rating system for all articles - Dev
+1. Testing rating system of articles for all pages - QA
+1. Modify the drop-down list in the menu of theory - Dev
+
 # 2021-08-31
 ## Actions (Top - most important)
 1. Create Sprint 3 and add all the tasks except "Resolved"
