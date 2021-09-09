@@ -3,6 +3,7 @@
 1. Implement a rating system for all articles - Dev
 1. Testing rating system of articles for all pages - QA
 1. Modify the drop-down list in the menu of theory - Dev
+1. Сheck adjenda for usability on a white theme - QA
 
 # 2021-08-31
 ## Actions (Top - most important)
