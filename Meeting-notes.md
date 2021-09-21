@@ -1,3 +1,8 @@
+# 2021-09-21
+## Actions (Top - most important)
+1. Rewrite the task - "Testing rating system of articles", add description of tasks
+1. Upload document (technical requirement) of video - PM/dev
+
 # 2021-09-07
 ## Actions (Top - most important)
 1. Implement a rating system for all articles - Dev
