@@ -1,3 +1,11 @@
+# 2021-09-28
+## Actions (Top - most important)
+1.Create a task for the "Search" button like in Camp - dev
+1.Find out prices and what material is nedded for the video - PM
+1.Create page title - make concept- PM
+1.Share link "Meeting notes" of Portal - PM
+1.Create new project in github for LMS - PM
+
 # 2021-09-21
 ## Actions (Top - most important)
 1. Rewrite the task - "Testing rating system of articles", add description of tasks
