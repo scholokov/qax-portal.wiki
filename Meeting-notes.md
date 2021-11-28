@@ -1,3 +1,22 @@
+# 2021-11-23
+## Agenda of next meeting 
+1. Create task - Cheack all URL for all lession (change russian URL to english)
+2. Match preview witn current version
+3. Create vote in telegram channel about design by QA block
+4. Add original castomize picture for each leasson
+5. Add prewiev for lesson 
+6. Change meotodology for project from sprit by period to sprit by theme (QA | PM\BA)
+7. QA program is DONE
+8. Next priority - PM\BA course
+9. Next stage after PM\BA course - organaize main page (menu)
+10. Check the list if everything is ready for the QA course - what was originally and what is now
+11. Check articles / topics that are not relevant
+12. Create page for archive themes
+13. Add notification about new article - Backlog add
+14. Add article with manual
+
+
+
 # 2021-10-11
 ## Agenda of next meeting 
 1. Дополнительные вопросы:
