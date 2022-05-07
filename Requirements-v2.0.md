@@ -11,6 +11,9 @@ Password|Password|password|7-25|+|Password|please enter Password| `empty` `must 
 Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `must contain at least one lowercase letter, one capital letter, and one number`| `Please confirm your password`
 
 
+***
+
+
 ## <a href="https://portal.qax-camp.com.ua/trainers/">"Our team"</a> page requirements
 
 * Список тренеров должен соответствовать таковому на странице <a href="https://qax-camp.com.ua/our_trainers.php">QAX Camp - Наші тренери</a>
