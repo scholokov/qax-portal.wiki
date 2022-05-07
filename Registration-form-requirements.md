@@ -11,4 +11,16 @@ Password|Password|password|7-25|+|Password|please enter Password| `empty` `must 
 Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `must contain at least one lowercase letter, one capital letter, and one number`| `Please confirm your password`
 
 
+## Требования к разделу <a href="https://portal.qax-camp.com.ua/trainers/">"Our team"</a>
+
+* Список тренеров должен соответствовать таковому на странице <a href="https://qax-camp.com.ua/our_trainers.php">QAX Camp - Наші тренери</a>
+* У каждого тренера должно быть личное фото
+* Табица с данным о тренере должна располагаться справа от фото
+* Строки таблицы должны быть одного цвета
+* Строки таблицы должны быть читаемы в любом режиме отражения сайта (день\ночь)
+* Данные о тренере должны быть обрамлены в рамку с закруглеными краями
+* Таблица с данными о тренере должна содержать: Имя, Фамилию, должность, опыт работы, опыт преподавательской деятельности
+* Данные о тренерах должны быть на английском языке
+* Превью страницы должен быть отличным от превью "по умолчанию"
+* Заголовок и его содержание должны быть на английском
 
