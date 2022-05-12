@@ -32,7 +32,7 @@ Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `m
 ## Course requirements
 
 **Курс состоит:**
-- Каждый курс содержит минимум 1 Урок
+- Каждый курс содержит минимум 1 <a href="https://github.com/scholokov/qax-portal/wiki/Non-functional-requirements-v2.0#lesson-requirements">Урок</a>
 - Каждый курс может содержать 1 или более Тестов
 
 **URL курса:**
