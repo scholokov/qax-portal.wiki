@@ -29,6 +29,16 @@ Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `m
 
 
 ***
+## Program requirements
+
+**Программа состоит:**
+- Программа состоит из курсов и дополнительных материалов
+- Программа может быть разбита на смысловые блоки
+
+
+
+
+***
 ## Course requirements
 
 **Курс состоит:**
