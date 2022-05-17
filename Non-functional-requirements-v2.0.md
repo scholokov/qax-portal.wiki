@@ -1,4 +1,4 @@
-### Структура учебного контента
+# Структура учебного контента
 
 ## Program requirements
 
@@ -118,7 +118,7 @@
 
 ***
 
-### Требования к страницам
+# Требования к страницам
 
 ## <a href="https://portal.qax-camp.com.ua/register/">Register page</a> requirements
 
