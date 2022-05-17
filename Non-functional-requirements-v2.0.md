@@ -8,10 +8,10 @@
 <details>
 <summary>Список программ</summary>
 
-## > - QA Program
-## > - PM Program
-## > - Recruitment
-## > - English
+> - QA Program
+> - PM Program
+> - Recruitment
+> - English
  </details>
 
 
@@ -34,10 +34,10 @@
 - Превью может совпадать с превью уроков, содержащихся в курсе
 - Превью в разрезе курсов, должно быть уникальным
 
-<details>
+### <details>
 <summary>Список курсов QA</summary>
 
-### **QA Basics**
+**QA Basics**
 > - Тестировщик. Кто это?
 > - Виды тестирования
 > - Уровни тестирования, Пирамида тестов
