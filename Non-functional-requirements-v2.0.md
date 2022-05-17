@@ -8,10 +8,10 @@
 <details>
 <summary>Список программ</summary>
 
-> - QA Program
-> - PM Program
-> - Recruitment
-> - English
+## > - QA Program
+## > - PM Program
+## > - Recruitment
+## > - English
  </details>
 
 
@@ -37,7 +37,7 @@
 <details>
 <summary>Список курсов QA</summary>
 
-# **QA Basics**
+### **QA Basics**
 > - Тестировщик. Кто это?
 > - Виды тестирования
 > - Уровни тестирования, Пирамида тестов
