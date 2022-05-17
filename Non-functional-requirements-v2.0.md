@@ -2,7 +2,16 @@
 
 **Программа состоит:**
 - Программа состоит из <a href="https://github.com/scholokov/qax-portal/wiki/Non-functional-requirements-v2.0#course-requirements">курсов</a> и дополнительных материалов
-- Программа может быть разбита на смысловые блоки
+
+<details>
+<summary>Список программ</summary>
+
+> - QA Program
+> - PM Program
+> - Recruitment
+> - English
+ </details>
+
 
 
 ***
@@ -24,7 +33,7 @@
 - Превью в разрезе курсов, должно быть уникальным
 
 <details>
-<summary>Список курсов</summary>
+<summary>Список курсов QA</summary>
 
 ### **QA Basics**
 > - Тестировщик. Кто это?
@@ -37,6 +46,8 @@
 > - Тестирование требований
 > - Роли и артефакты в проектной команде
 > - SDLC / STLC
+
+
  </details>
 
 
@@ -96,8 +107,7 @@
 ## Tests requirements
 
 * Тест доступен тольпо после прохождени урока
-* Тест не ограничен по времени
-* Тест должен быть завершен в рамках одной сессии
+* Время прохождения теста ограничено 5 минутами
 * Результаты незавершенных тестов не сохраняются
 * После завершения теста верные реультаты отмечены зеленым
 * После заврешения теста не верные результаты отмечены красным
@@ -107,18 +117,29 @@
 ***
 
 
-## <a href="https://portal.qax-camp.com.ua/register/">Registration form</a> requirements
+## <a href="https://portal.qax-camp.com.ua/register/">Register page</a> requirements
+
+**Превью страницы регистрации**
+
+* Страница регистрации должна иметь превью отличное от "по умолчанию"
+
+
+
 <details>
-<summary>Таблица требований к полям формы</summary>
+<summary> Таблица требований к полям формы</summary>
+
+
 **id** | **label** | **field type** | **filed size, symbols** | **required** | **Placeholder** | **Help Text** | **validation** | **validation message**
 :---:|:-------:|:------------:|:------------:|:-------------------:|:-------------:|:-----------:|:------------:|:-------------------
 Username | Username | text | 7-25 | + | Username | please enter Username | `empty` `unique username` `English only` | `Username is required`  `Username cannot be an email` `Your username contains invalid characters` `You are not allowed to use this word as your username`
 First Name | First Name | text | 2-25 | + | First Name | please enter First Name |`empty` `alphabetic only` | `First Name is required`
 Last Name | Last Name | text | 2-25 | + | Last Name | please enter Last Name | `empty` `alphabetic only` | `Last Name is required`
 E-mail Address | E-mail Address	| text | 7-25 |	+ |	E-mail Address| please enter E-mail Address |	`empty` `unique e-mail`	| `You must provide your email`
-Mobile Number|Mobile Number|text|7-30|+||Mobile Number|`please enter Mobile Number`|`empty``numbers only` `Mobile Phone is required`
+Mobile Number|Mobile Number|text|7-30|+|Mobile Number|`please enter Mobile Number`|`empty``numbers only`| `Mobile Phone is required`
+telegram_id|telegram_id|text|2-30|+|telegram_id|please enter telegram_id|`empty``unique telegram_id`|`telegram_id is required` `this id is already registered`
 Password|Password|password|7-25|+|Password|please enter Password| `empty` `must contain at least one lowercase letter one capital letter, and one number` |` You must provide password` `Password is required`
 Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `must contain at least one lowercase letter, one capital letter, and one number`| `Please confirm your password`
+
  </details>
 
 
