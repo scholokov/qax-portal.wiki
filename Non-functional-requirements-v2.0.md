@@ -141,6 +141,8 @@ Last Name | Last Name | text | 2-25 | + | Last Name | please enter Last Name | `
 E-mail Address | E-mail Address	| text | 7-25 |	+ |	E-mail Address| please enter E-mail Address |	`empty` `unique e-mail`	| `You must provide your email`
 Mobile Number|Mobile Number|text|7-30|+|Mobile Number|`please enter Mobile Number`|`empty``numbers only`| `Mobile Phone is required`
 telegram_id|telegram_id|text|2-30|+|telegram_id|please enter telegram_id|`empty``unique telegram_id`|`telegram_id is required` `this id is already registered`
+github_id|github_id|text|2-30|-|github_id|please enter telegram_id|`empty``unique github_id`| `this id is already registered`
+linkedin|linkedin|text|2-50|-|linkedin|please enter linkedin|`empty``unique linkedin`| `this link is already registered`
 Password|Password|password|7-25|+|Password|please enter Password| `empty` `must contain at least one lowercase letter one capital letter, and one number` |` You must provide password` `Password is required`
 Confirm Password|Confirm Password|password|7-25|+|Confirm Password| | `empty` `must contain at least one lowercase letter, one capital letter, and one number`| `Please confirm your password`
 
