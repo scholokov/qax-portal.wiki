@@ -1,5 +1,11 @@
 # Структура учебного контента
 
+1. <a href="https://github.com/scholokov/qax-portal/wiki/Requirements-v2.0#program-requirements">**Программа**</a> 
+1. <a href="https://github.com/scholokov/qax-portal/wiki/Requirements-v2.0#course-requirements">**Курс**</a> 
+1. <a href="https://github.com/scholokov/qax-portal/wiki/Requirements-v2.0#lesson-requirements">**Урок**</a> 
+1. <a href="https://github.com/scholokov/qax-portal/wiki/Requirements-v2.0#topic-requirements">**Топик**</a> 
+
+
 ## Program requirements
 
 **Программа состоит:**
