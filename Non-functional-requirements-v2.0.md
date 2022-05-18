@@ -5,6 +5,9 @@
 **Программа состоит:**
 - Программа состоит из <a href="https://github.com/scholokov/qax-portal/wiki/Non-functional-requirements-v2.0#course-requirements">курсов</a> и дополнительных материалов
 
+**URL программы**
+- URL программы может состоять только из латинских символов, цифр, дефисов и нижних подчеркиваний
+
 <details>
 <summary>Список программ</summary>
 
