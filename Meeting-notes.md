@@ -13,7 +13,7 @@
   2) Таблица с контентом - 30мин.
 
 
-# 2022-05-04 (internal)
+# 2022-05-04 (external)
 ## Agenda of next meeting
 
 - Content’s table (М.Боровиков)
