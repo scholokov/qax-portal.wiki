@@ -65,6 +65,15 @@
 
  </details>
 
+<details>
+<summary><a href="https://portal.qax-camp.com.ua/courses/sql/">Базы данных, SQL</a></summary>
+
+> - Базы данных – Что это такое и с чем их едят
+> - SQL – Основы выборки данных
+> - SQL – Основы выборки данных – Часть 2
+> - Еще немного SQL
+
+ </details>
 
 ***
 
