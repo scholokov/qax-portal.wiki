@@ -45,10 +45,13 @@
 - Превью может совпадать с превью уроков, содержащихся в курсе
 - Превью в разрезе курсов, должно быть уникальным
 
-<details>
-<summary>Список курсов QA</summary>
 
-**<a href="https://portal.qax-camp.com.ua/qa-basics/">QA Basics</a>**
+### Список курсов QA
+
+<details>
+<summary><a href="https://portal.qax-camp.com.ua/qa-basics/">QA Basics</a></summary>
+
+
 > - Тестировщик. Кто это?
 > - Виды тестирования
 > - Уровни тестирования, Пирамида тестов
