@@ -72,6 +72,25 @@
  </details>
 
 <details>
+<summary>Базовые инструменты</summary>
+ </details>
+
+<details>
+<summary>Продвинутая QA теория</summary>
+ </details>
+
+<details>
+<summary>WEB технологии</summary>
+
+Web Testing(back-end+front-end)
+> - 
+
+Mobile Testing
+> - 
+
+ </details>
+
+<details>
 <summary><a href="https://portal.qax-camp.com.ua/courses/sql/">Базы данных, SQL</a></summary>
 
 Основной материал:
@@ -80,6 +99,10 @@
 > - SQL – Основы выборки данных – Часть 2
 > - Еще немного SQL
 
+ </details>
+
+<details>
+<summary>CV</summary>
  </details>
 
 ***
