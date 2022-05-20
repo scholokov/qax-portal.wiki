@@ -73,10 +73,25 @@
 
 <details>
 <summary>Базовые инструменты</summary>
+
+> - Jira
+> - GitHub – Overal Overview
+> - Test Management System (TMS)
+> - Zephyr Scale (TM4J)
+> - TestRail
+
  </details>
 
 <details>
 <summary>Продвинутая QA теория</summary>
+
+> - Verification VS Validation
+> - Traceability matrix
+> - Test Plan vs Test Strategy
+> - Load Testing
+> - Priority VS Severity
+> - Metrics
+
  </details>
 
 <details>
