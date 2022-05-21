@@ -139,6 +139,7 @@
 
 <details>
 <summary>CV</summary>
+
 > - Составление резюме (CV) – From HR Side
 > - Составление резюме (CV) – From Tech Side
 > - Как пройти собеседование – From HR Side
