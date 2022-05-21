@@ -48,7 +48,7 @@
 - Превью в разрезе курсов, должно быть уникальным
 
 
-### Список курсов QA
+### QA course list
 
 <details>
 <summary><a href="https://portal.qax-camp.com.ua/qa-basics/">QA Basics</a></summary>
