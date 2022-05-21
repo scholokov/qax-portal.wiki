@@ -72,7 +72,7 @@
  </details>
 
 <details>
-<summary>Базовые инструменты</summary>
+<summary><a href="https://portal.qax-camp.com.ua/courses/qa-basic-programs/">Базовые инструменты</a></summary>
 
 > - Jira
 > - GitHub – Overal Overview
@@ -83,7 +83,7 @@
  </details>
 
 <details>
-<summary>Продвинутая QA теория</summary>
+<summary><a href="https://portal.qax-camp.com.ua/courses/testing-theory/">Продвинутая QA теория</a></summary>
 
 > - Verification VS Validation
 > - Traceability matrix
@@ -97,11 +97,32 @@
 <details>
 <summary>WEB технологии</summary>
 
-Web Testing(back-end+front-end)
-> - 
-
-Mobile Testing
-> - 
+> - Fundamentals of Internet technologies applied for Websites (Client–server model) 
+> - Клиент-серверная архитектура
+> - Клиент-серверная архитектура
+> - Что такое сетевой протокол? Модель OSI
+> - Коды состояния HTTP и как их интерпретировать 
+> - Разница между HTTP и HTTPS 
+> - Объяснение асимметричного шифрования (HTTPS) на почтовых голубях 
+> - DNS
+> - Как работает SSL-сертификат, как браузер и сайт устанавливают безопасное соединение 
+> - Обзор способов и протоколов аутентификации в веб-приложениях
+> - REST API Testing 
+> - Освоение тестирования REST API 
+> - Введение в REST-запросы и тестирование GET-запросов 
+> - Архитектура REST 
+> - REST vs SOAP -на английском, перевод нужен? 
+> - JSON vs XML vs HTML
+> - Определения методов (Method Definitions) REST 
+> - Что на самом деле происходит, когда пользователь вбивает в браузер адрес google.com
+> - Путь критической визуализации 
+> - HTML&CSS Basics
+> - SpeedLab
+> - Типы Web-атак
+> - HTML and CSS Валидаторы
+> - Postman
+> - JSON - что это?
+> - Как работают веб приложения FrontEnd BackEnd
 
  </details>
 
@@ -118,6 +139,15 @@ Mobile Testing
 
 <details>
 <summary>CV</summary>
+> - Составление резюме (CV) – From HR Side
+> - Составление резюме (CV) – From Tech Side
+> - Как пройти собеседование – From HR Side
+> - Как пройти собеседование – From Tech Side
+> - Work search tips
+> - Djinni – зачем он нужен?
+> - LinkedIn – как выжать максимум (для поиска вакансий)
+
+
  </details>
 
 ***
