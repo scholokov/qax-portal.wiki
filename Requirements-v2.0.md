@@ -74,11 +74,42 @@
 <details>
 <summary><a href="https://portal.qax-camp.com.ua/courses/qa-basic-programs/">Базовые инструменты</a></summary>
 
-> - Jira
-> - GitHub – Overal Overview
+Jira
+> - Jira – Создание Задачи/Бага
+> - Jira - Переведение Задачи/Бага по статусам
+> - Jira - Как перенести задачу в SPRINT? Почему задача не отображается на доске?
+> - Jira – Filters, Bulk Tasks Edit
+> - Jira – Dashboards
+
+GitHub
+> - GitHub – Development Flow
+> - GitHub – Actions
+> - GitHub – Code
+> - GitHub – How To Create a Bug?
+> - GitHub - Work with Issues
+> - GitHub – How To Upload Images
+> - GitHub – How To Create Tables
+> - GitHub – How To Create Labels and Boards 
+
+Test Management System (TMS)
 > - Test Management System (TMS)
-> - Zephyr Scale (TM4J)
-> - TestRail
+> - Quiz
+
+Zephyr Scale (TM4J)
+> - Zephyr Scale - 1. Folders Structure: Tests)
+> - Zephyr Scale - 2. Creating: Test Cases / Checklists
+> - Zephyr Scale - 2a. Difference between Test-cases and Check-lists
+> - Zephyr Scale - 2b. Priority
+> - Zephyr Scale - 2c. Cases Review
+> - Zephyr Scale - 3. Linking: Cases to Tasks
+> - Zephyr Scale - 4. Folders Structure: Cycles
+> - Zephyr Scale - 5. Creating: Cycle Execution
+> - Zephyr Scale – 6. Linking: Execution to Tasks
+> - Zephyr Scale – 7. Cycle Execution
+> - Zephyr Scale – 8. Linking: Issues to Cycles
+
+TestRail
+> - TestRail - Описание
 
  </details>
 
@@ -148,7 +179,80 @@
 > - Djinni – зачем он нужен?
 > - LinkedIn – как выжать максимум (для поиска вакансий)
 
+ </details>
 
+<details>
+<summary>Процессы</summary>
+
+Основной материал:
+
+SDLC\STLC
+> - SDLC
+> - Task/Issue workflow: creation and processing of tasks and issues
+> - SDLC / STLC
+
+Agile / SCRUM / Kanban
+> - SCRUM & Kanban
+> - SCRUM 
+> - Стори поинты, и зачем вот это все?
+> - Методология Kanban
+> - SDLC / STLC
+
+Metro Retro
+> - Metro Retro
+
+GitFlow
+> -  GitFlow
+
+Дополнительные материалы:
+> - Scrum и XP – Заметки с передовой – Хенрик Книберг
+> - Scrum и Kanban – Выжимаем максимум – Хенрик Книберг и Маттиас Скарин
+> - Скрам – Scrum Alliance Inc
+> - Scrum и XP – Заметки с передовой – Хенрик Книберг
+
+ </details>
+
+<details>
+<summary>Особенности тестирования на различных платформах</summary>
+
+> - Особенности тестирования на различных платформах
+> - Особенности мобильного тестирования
+> - How to test mobile apps
+> - Особенности тестирования десктопных приложений 
+> - Тестирование Игр
+> - GameDev, Отличия тестирования игр от классических приложений
+
+ </details>
+
+<details>
+<summary>Web, Mobile, UI Testing</summary>
+
+> - Browserstack
+> - Типовые элементы интерфейса
+> - Extensions for Testing UI
+> - Веселое выступление о необычных дизайнах продуктов
+> - Параметры Экрана
+> - Что такое Viewport
+> - Devtools – Как посмотреть характеристики шрифта на сайте
+
+ </details>
+
+<details>
+<summary>Soft Skills development</summary>
+
+> - Обучение – это привычка! – Андрей Курпатов
+> - Art Of Leadership
+
+ </details>
+
+<details>
+<summary>other</summary>
+
+> - CamelCase, snake_case и другие регистры
+> - Total Commander
+> - SessionBox
+> - RegexOne
+> - Test Data Generation Tools
  </details>
 
 ***
